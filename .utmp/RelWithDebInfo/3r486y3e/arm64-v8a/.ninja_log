@@ -1,0 +1,12 @@
+# ninja log v5
+3	91	1797610810131943653	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	7bbd89db0dd5f49a
+92	154	1797610810188012212	/Users/apach/Documents/UnityGames/StopTheConvoy/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3r486y3e/obj/arm64-v8a/libswappywrapper.so	9bc2227ec59ea24c
+1	514	1797610810551222094	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e71e021c07119d84
+2	521	1797610810559673378	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	a230dab2523dac2e
+1	526	1797610810565158442	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	2dca4e4fa0b502f1
+2	533	1797610810570783048	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	c20923ccaa7c9f87
+1	552	1797610810590912296	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	e07867a0d24c2df
+3	568	1797610810606641151	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d334c01658a975d0
+1	617	1797610810655908349	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	b7616721eb06b8de
+0	687	1797610810725404171	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	c3aa5838f2702b5b
+687	728	1797610810765966001	/Users/apach/Documents/UnityGames/StopTheConvoy/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3r486y3e/obj/arm64-v8a/libgame.so	6c604b2d3e24e49d

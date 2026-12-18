@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ebe556277b0d4494a2fad38d946af08, type: 3}
+  m_Name: Armored
+  m_EditorClassIdentifier: StopConvoy::StopConvoy.ModuleConfig
+  spriteName: enemy_apc
+  spriteWidth: 1.75
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  modelName: tripo_apc
+  modelLength: 2.94
+  modelYaw: 0
+  fallbackColor: {r: 0.85, g: 0.55, b: 0.15, a: 1}
+  maxHp: 1500
+  length: 3.02
+  colliderRadius: 0.9
+  weakSpot: 0
+  blastDamage: 450
+  blastRadius: 3.8
+  blastEdgeFactor: 0.35
+  explosionSize: 2.56
+  screenShake: 0.45
+  hitStop: 0.06
+  debrisCount: 7

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ebe556277b0d4494a2fad38d946af08, type: 3}
+  m_Name: Tanker
+  m_EditorClassIdentifier: StopConvoy::StopConvoy.ModuleConfig
+  spriteName: enemy_buggy
+  spriteWidth: 1.15
+  tint: {r: 1, g: 0.86, b: 0.62, a: 1}
+  modelName: tripo_tanker
+  modelLength: 2.71
+  modelYaw: 0
+  fallbackColor: {r: 1, g: 0.6, b: 0.15, a: 1}
+  maxHp: 450
+  length: 2.79
+  colliderRadius: 0.63
+  weakSpot: 1
+  blastDamage: 450
+  blastRadius: 5.89
+  blastEdgeFactor: 0.35
+  explosionSize: 3.24
+  screenShake: 0.5
+  hitStop: 0.06
+  debrisCount: 8

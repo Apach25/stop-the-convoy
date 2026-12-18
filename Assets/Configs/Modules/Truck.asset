@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ebe556277b0d4494a2fad38d946af08, type: 3}
+  m_Name: Truck
+  m_EditorClassIdentifier: StopConvoy::StopConvoy.ModuleConfig
+  spriteName: truck
+  spriteWidth: 1.35
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  modelName: tripo_truck
+  modelLength: 2.48
+  modelYaw: 0
+  fallbackColor: {r: 0.58, g: 0.28, b: 0.85, a: 1}
+  maxHp: 700
+  length: 2.48
+  colliderRadius: 0.68
+  weakSpot: 0
+  blastDamage: 450
+  blastRadius: 3.8
+  blastEdgeFactor: 0.35
+  explosionSize: 1.35
+  screenShake: 0.25
+  hitStop: 0
+  debrisCount: 3

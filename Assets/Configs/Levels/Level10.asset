@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccec8408898634342bd9754033144f56, type: 3}
+  m_Name: Level10
+  m_EditorClassIdentifier: StopConvoy::StopConvoy.LevelConfig
+  routes:
+  - road:
+    - {x: -8.2, y: 8.5}
+    - {x: -1.2, y: 8.5}
+    - {x: -1.2, y: 5}
+    - {x: -4.4, y: 5}
+    - {x: -4.4, y: 1}
+    - {x: -1.7, y: 1}
+    - {x: -1.7, y: -2.6}
+    - {x: -4.4, y: -2.6}
+    - {x: -4.4, y: -10}
+    - {x: -1.6, y: -10}
+    convoy:
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: 79284ebf5cc6b485fa8e57fb002559e8, type: 2}
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: 6cc6d9424c584495889418078a281bdd, type: 2}
+    - {fileID: 11400000, guid: 79284ebf5cc6b485fa8e57fb002559e8, type: 2}
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: 6cc6d9424c584495889418078a281bdd, type: 2}
+    startDelay: 0
+  - road:
+    - {x: 8.2, y: 8.5}
+    - {x: 1.2, y: 8.5}
+    - {x: 1.2, y: 5}
+    - {x: 4.4, y: 5}
+    - {x: 4.4, y: 1}
+    - {x: 1.7, y: 1}
+    - {x: 1.7, y: -2.6}
+    - {x: 4.4, y: -2.6}
+    - {x: 4.4, y: -10}
+    - {x: 1.6, y: -10}
+    convoy:
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: 79284ebf5cc6b485fa8e57fb002559e8, type: 2}
+    - {fileID: 11400000, guid: 6cc6d9424c584495889418078a281bdd, type: 2}
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: 79284ebf5cc6b485fa8e57fb002559e8, type: 2}
+    - {fileID: 11400000, guid: 6cc6d9424c584495889418078a281bdd, type: 2}
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    startDelay: 6
+  cornerRadius: 1
+  viewScale: 1.3
+  corePosition: {x: 0, y: -10.4}
+  turretPosition: {x: 0, y: -6}
+  speed: 0.62
+  gap: 0.55
+  catchUp: 1.8
+  hpMultiplier: 3.6
+  breachDistance: 1.2
+  blastDelayPerUnit: 0.07

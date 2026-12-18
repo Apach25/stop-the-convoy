@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccec8408898634342bd9754033144f56, type: 3}
+  m_Name: Level04
+  m_EditorClassIdentifier: StopConvoy::StopConvoy.LevelConfig
+  routes:
+  - road:
+    - {x: -3.5, y: 31}
+    - {x: -3.5, y: 22.5}
+    - {x: 3.6, y: 22.5}
+    - {x: 3.6, y: 14}
+    - {x: -3.5, y: 14}
+    - {x: -3.5, y: 5.5}
+    - {x: 3.2, y: 5.5}
+    - {x: 3.2, y: -4.6}
+    convoy:
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    - {fileID: 11400000, guid: aff32cbf26ec2499c94c1a8ac10c06c1, type: 2}
+    - {fileID: 11400000, guid: 6cc6d9424c584495889418078a281bdd, type: 2}
+    - {fileID: 11400000, guid: 79284ebf5cc6b485fa8e57fb002559e8, type: 2}
+    - {fileID: 11400000, guid: aff32cbf26ec2499c94c1a8ac10c06c1, type: 2}
+    - {fileID: 11400000, guid: aff32cbf26ec2499c94c1a8ac10c06c1, type: 2}
+    - {fileID: 11400000, guid: 6cc6d9424c584495889418078a281bdd, type: 2}
+    - {fileID: 11400000, guid: 79284ebf5cc6b485fa8e57fb002559e8, type: 2}
+    - {fileID: 11400000, guid: d39b2e537c1f74015999113a4d53a753, type: 2}
+    startDelay: 0
+  cornerRadius: 2.3
+  viewScale: 1
+  corePosition: {x: 3.2, y: -6.3}
+  turretPosition: {x: -1.2, y: -6.9}
+  speed: 1.2
+  gap: 0.55
+  catchUp: 1.8
+  hpMultiplier: 1.5
+  breachDistance: 1.9
+  blastDelayPerUnit: 0.07

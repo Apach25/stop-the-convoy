@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03f9e1e971b7340128affe82fa1e5b8e, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: StopConvoy::StopConvoy.SoundBank
+  mixer: {fileID: 24100000, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  shot:
+    clips:
+    - {fileID: 8300000, guid: 94c76166d7d47468aa4a149e259ff24e, type: 3}
+    - {fileID: 8300000, guid: a24ff9a8c21284dfa922c57c8731e9d7, type: 3}
+    - {fileID: 8300000, guid: 125b9f208752d45198f2cc312b7a5834, type: 3}
+    volume: 0.55
+    pitch: {x: 0.93, y: 1.07}
+    cooldown: 0.05
+    maxVoices: 3
+    priority: 64
+    output: {fileID: -6469839234200544660, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  casing:
+    clips:
+    - {fileID: 8300000, guid: e77622fe89b68482b89307675595906e, type: 3}
+    - {fileID: 8300000, guid: 7e0c86e136acc46caa6115f43bd6cead, type: 3}
+    volume: 0.22
+    pitch: {x: 0.85, y: 1.2}
+    cooldown: 0.07
+    maxVoices: 2
+    priority: 200
+    output: {fileID: -6469839234200544660, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  hit:
+    clips:
+    - {fileID: 8300000, guid: c0469c78040124b98836fbcd157212fc, type: 3}
+    - {fileID: 8300000, guid: 48b4ec4307a794a58a3959d023211d53, type: 3}
+    - {fileID: 8300000, guid: 6d1ea1a7c2e944e0bb51b75e6993c779, type: 3}
+    volume: 0.5
+    pitch: {x: 0.9, y: 1.12}
+    cooldown: 0.035
+    maxVoices: 4
+    priority: 96
+    output: {fileID: -6469839234200544660, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  explosion:
+    clips:
+    - {fileID: 8300000, guid: 2ea814e47d8ec4ddc971a18646055db3, type: 3}
+    - {fileID: 8300000, guid: 834e38e875be14821ac94af8e7538865, type: 3}
+    - {fileID: 8300000, guid: 5c86a8405af3a4aa3a27258b8288e3b0, type: 3}
+    - {fileID: 8300000, guid: 0936fce7f773d4c73903328ee39d185a, type: 3}
+    volume: 0.95
+    pitch: {x: 0.85, y: 1.12}
+    cooldown: 0.04
+    maxVoices: 5
+    priority: 32
+    output: {fileID: -1154067347760914877, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  coreHit:
+    clips:
+    - {fileID: 8300000, guid: e519f30a2e27846ceae29be28e6401bb, type: 3}
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+    cooldown: 0.15
+    maxVoices: 2
+    priority: 16
+    output: {fileID: -6601116645327779334, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  waveHorn:
+    clips:
+    - {fileID: 8300000, guid: 3371940afe4624444a8e50efe0389e50, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+    cooldown: 0.5
+    maxVoices: 1
+    priority: 48
+    output: {fileID: -6601116645327779334, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  alarmLoop: {fileID: 8300000, guid: 3b9b87de04c55477fb58b6c77da54e32, type: 3}
+  alarmOutput: {fileID: -6601116645327779334, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  alarmVolume: 0.55
+  alarmFromCore: 0.35
+  click:
+    clips:
+    - {fileID: 8300000, guid: 95fae57cf024d4430be1c358f9a737ea, type: 3}
+    volume: 0.6
+    pitch: {x: 0.97, y: 1.03}
+    cooldown: 0.05
+    maxVoices: 2
+    priority: 48
+    output: {fileID: -6807669015921078224, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  win:
+    clips:
+    - {fileID: 8300000, guid: 64608c57ceead4291aa040a5673b9ae6, type: 3}
+    volume: 0.9
+    pitch: {x: 1, y: 1}
+    cooldown: 1
+    maxVoices: 1
+    priority: 0
+    output: {fileID: -6807669015921078224, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  lose:
+    clips:
+    - {fileID: 8300000, guid: 34d2f5150bfef48c3b0321aade64e791, type: 3}
+    volume: 0.9
+    pitch: {x: 1, y: 1}
+    cooldown: 1
+    maxVoices: 1
+    priority: 0
+    output: {fileID: -6807669015921078224, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  musicBase: {fileID: 8300000, guid: a13a56d9f11b94960b2c7d78ecc5e5d3, type: 3}
+  musicHot: {fileID: 8300000, guid: 4b1e96d53d3ad432281d8aaa59597e1e, type: 3}
+  musicOutput: {fileID: 8623659703871969351, guid: bacbfb6995473450d99818a1c1eb7c22, type: 2}
+  musicVolume: 0.8
+  lastWaveTempo: 1.06
+  endDuck: 0.45
+  endCutoff: 1100
+  slowMoPitch: 0.72

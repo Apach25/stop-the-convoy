@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3e4d88b90b8b4e5b8a0b4f5b3fc6c04, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: StopConvoy::StopConvoy.GameConfig
+  levels:
+  - {fileID: 11400000, guid: bf9ff0756e8a54a6fa4e46c2c71902e7, type: 2}
+  - {fileID: 11400000, guid: da0dad51dc2794946b1e21adf020331d, type: 2}
+  - {fileID: 11400000, guid: d894501ebcf8143129d64a909610b9d5, type: 2}
+  - {fileID: 11400000, guid: 27c128885a8814d30b954b69dde5c17b, type: 2}
+  - {fileID: 11400000, guid: a36473181ef02412c9aa03e6fa44cafd, type: 2}
+  - {fileID: 11400000, guid: 03e9048cc233c4503b32580559b45b31, type: 2}
+  - {fileID: 11400000, guid: 0da16a441b214470e9775cb8a59c9483, type: 2}
+  - {fileID: 11400000, guid: e55013d94ec1c4040ab411c0105cf4b5, type: 2}
+  - {fileID: 11400000, guid: ff769e2a3869c4033926c20ff673a7e6, type: 2}
+  - {fileID: 11400000, guid: 39fa10bd9972d4db2b24b31b4a93c975, type: 2}
+  endlessLoop: 3
+  endlessHpGrowth: 1.18
+  turret: {fileID: 11400000, guid: bd3786cc7dccb47e690d6c2351948e69, type: 2}
+  sound: {fileID: 11400000, guid: 80dddb0f1d3d549afba3d6661fa4f096, type: 2}

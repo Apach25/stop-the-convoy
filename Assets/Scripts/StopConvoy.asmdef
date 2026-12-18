@@ -1,0 +1,11 @@
+{
+    "name": "StopConvoy",
+    "rootNamespace": "StopConvoy",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime"
+    ],
+    "autoReferenced": true
+}
